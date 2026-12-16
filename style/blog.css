@@ -10,6 +10,10 @@ main {
   max-width: calc(var(--main) + var(--side) - 2 * var(--pad) - var(--borderw));
 }
 
+/* #firsttitle { */
+/* font-size: 20px; */
+/* } */
+
 .left {
   flex-direction: column;
   justify-content: flex-start;
@@ -50,7 +54,35 @@ main {
   text-decoration: underline;
 }
 
+.allposts {
+  list-style: " - ";
+  margin: 3ch;
+  padding: 0;
+}
+
+.allposts li {
+  margin-bottom: 2ch;
+  padding-left: 0;
+}
+
+.allposts a {
+  color: var(--textcol);
+  text-decoration: none;
+}
+
+.allposts a:hover {
+  color: var(--accentcol);
+  text-decoration: underline;
+}
+
+
 .recentposts time {
+  display: block;
+  opacity: 0.6;
+  text-align: right;
+}
+
+#blogindex {
   display: block;
   opacity: 0.6;
   text-align: right;
