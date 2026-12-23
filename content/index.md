@@ -1,4 +1,5 @@
 ---
+tabtitle: Home
 maintitle: About Me
 on_index: true
 ---

@@ -41,7 +41,7 @@
           <ul class="recentposts">
             {% for post in recent_posts %}
               <li>
-                <a href="{{ post.link }}"">{{ post.maintitle }}</a>
+                <a href="{{ post.link }}">{{ post.maintitle }}</a>
                 <time datetime="{{ post.date }}">{{ post.date }}</time>
               </li>
             {% endfor %}
@@ -59,7 +59,7 @@
         <ul class="allposts">
           {% for post in posts %}
             <li>
-              <a href="{{ post.link }}"">{{ post.maintitle }}</a>
+              <a href="{{ post.link }}">{{ post.maintitle }}</a>
               <br>
               <time datetime="{{ post.date }}">{{ post.date }}</time>
             </li>

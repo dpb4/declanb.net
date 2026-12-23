@@ -8,6 +8,45 @@ main {
 .maincontent {
   width: 100%;
   max-width: calc(var(--main) + var(--side) - 2 * var(--pad) - var(--borderw));
+  /* let wide code/math scroll instead of stretching the page */
+  min-width: 0;
+}
+
+.maincontent img {
+  max-width: 100%;
+  height: auto;
+}
+
+.maincontent pre {
+  padding: var(--pad);
+  overflow-x: auto;
+  border: var(--borderw) solid var(--linecol);
+}
+
+.maincontent .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* code highlighting (pygments token classes) */
+.codehilite :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) {
+  color: light-dark(#6a6a6a, #8f8f8f);
+}
+
+.codehilite :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .ow) {
+  color: light-dark(#8a2be2, #c792ea);
+}
+
+.codehilite :is(.s, .s1, .s2, .sa, .sb, .sc, .sd, .se, .sh, .si, .sr, .sx) {
+  color: light-dark(#0b7a0b, #7fd97f);
+}
+
+.codehilite :is(.m, .mb, .mf, .mh, .mi, .mo, .il) {
+  color: light-dark(#b04a00, #f0a868);
+}
+
+.codehilite :is(.nf, .fm, .nc, .nd, .nb, .bp) {
+  color: light-dark(#0057c2, #82aaff);
 }
 
 /* #firsttitle { */

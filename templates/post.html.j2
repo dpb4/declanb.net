@@ -8,7 +8,10 @@
   <link rel="stylesheet" href="../style/style.css">
   <link rel="stylesheet" href="../style/blog.css">
   <link rel="stylesheet" href="../style/mobile.css" media="(max-width: 110ch)">
-  <script src="theme.js"></script>
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous" onload="renderMathInElement(document.querySelector('.maincontent'))"></script>
 </head>
 
 <body>
@@ -25,9 +28,9 @@
       <div class="leftsection">
         <div class="leftcontent">
           <div class="nav">
-            <a id="first" href="index.html">home</a><br>
-            <a href="blog.html">blog</a><br>
-            <a href="projects.html">projects</a><br>
+            <a id="first" href="../index.html">home</a><br>
+            <a href="../blog.html">blog</a><br>
+            <a href="../projects.html">projects</a><br>
             <a href="https://github.com/dpb4" target="_blank">github <span class="ext">&#x2197;</span></a><br>
             <a id="last" href="https://www.linkedin.com/in/declan-bainbridge-01823029a/" target="_blank">linkedin <span
                 class="ext">&#x2197;</span></a><br>
@@ -41,14 +44,14 @@
           <ul class="recentposts">
             {% for post in recent_posts %}
               <li>
-                <a href="{{ post.link }}"">{{ post.maintitle }}</a>
+                <a href="../{{ post.link }}">{{ post.maintitle }}</a>
                 <time datetime="{{ post.date }}">{{ post.date }}</time>
               </li>
             {% endfor %}
 
             <br>
 
-            <a id="blogindex" href="../blog.html"">[ see all ]</a>
+            <a id="blogindex" href="../blog.html">[ see all ]</a>
             
           </ul>
         </div>
